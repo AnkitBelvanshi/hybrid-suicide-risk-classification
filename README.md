@@ -132,10 +132,3 @@ Classical TF-IDF models dominate on *lexical cues* — explicit keywords, n-gram
 - Do not deploy without (a) a crisis-response pipeline (e.g., surfacing vetted helplines, *never* auto-contacting anyone), (b) a clinician review loop, (c) auditability of every model decision.
 
 ---
-
-## Citation (if this helps your own work)
-
-```
-Belvanshi, A. (2025). Hybrid ML + LLM Suicide Risk Classification from Social Media Text.
-M.Tech project, IIT (ISM) Dhanbad.
-```
